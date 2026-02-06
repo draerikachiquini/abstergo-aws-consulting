@@ -43,4 +43,4 @@ Recomenda-se a continuidade da utilização das ferramentas implementadas e a fu
 - Guia de Design RESTful para Desenvolvedores.
 - Dashboard de Previsão de Custos AWS.
 
-**Assinatura do Responsável pelo Projeto:** *[Seu Nome Completo]*
+**Assinatura do Responsável pelo Projeto:** *Érika Chiquini*
